@@ -1,0 +1,13 @@
+{
+	"schemaVersion": 1,
+	"id": "clientcommands_libre",
+	"version": "1.0.0",
+	"name": "ClientCommands Libre",
+	"description": "Bypasses ClientCommands server-install/privilege checks.",
+	"authors": ["Andrew Kloet"],
+	"contact": {"homepage": "https://github.com/amrfti/clientcommands-libre", "sources": "https://github.com/amrfti/clientcommands-libre"},
+	"license": "ISC",
+	"environment": "client",
+	"mixins": ["clientcommands_libre.mixins.json"],
+	"depends": {"fabricloader": ">=0.20.1", "minecraft": "*", "clientcommands": "*"}
+}

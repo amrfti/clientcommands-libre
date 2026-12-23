@@ -1,0 +1,11 @@
+clientcommands-libre
+===
+
+Client-side Fabric mixin mod for ClientCommands.
+https://github.com/Earthcomputer/clientcommands
+
+Bypasses ClientCommands server-install/privilege checks.
+
+Build:
+
+$ gradle build

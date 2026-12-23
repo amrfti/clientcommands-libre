@@ -1,0 +1,8 @@
+{
+	"required": false,
+	"minVersion": "0.8",
+	"package": "net.kloet.clientcommandslibre.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["ClientCommandHelperMixin"],
+	"injectors": {"defaultRequire": 0}
+}
